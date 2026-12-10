@@ -1,0 +1,21 @@
+.Number-One,
+.Number-Three,
+.Number-Five {
+  background-color: rgb(255, 0, 0, 0.5);
+  font-family: "Verdana", "DejaVu Sans", "sans-serif";
+}
+
+#Number-Two {
+  color: rgb(0, 0, 255, 1);
+  font-size: 36px;
+}
+
+.Number-Three {
+  font-size: 24px;
+}
+
+#Number-Four {
+  background-color: rgba(0, 255, 0, 0.5);
+  font-size: 24px;
+  font-weight: bold;
+}
